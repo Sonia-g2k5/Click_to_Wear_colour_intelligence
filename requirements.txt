@@ -1,0 +1,7 @@
+flask>=2.3.0
+Pillow>=9.0.0
+numpy>=1.23.0
+scikit-learn>=1.2.0
+torch>=2.0.0
+torchvision>=0.15.0
+colorthief>=0.2.1
